@@ -21,6 +21,15 @@ The Arva SEO tools come from the Arva SEO connector. If they aren't available, t
 6. **Updates to check** (plugin 2.11.0 and later). A fix with `update_to_check` in `get_wordpress` was changed by a plugin update, and visitors still get the version the administrator checked. Explain its `note` in plain words, ask the person to open their important pages while signed in to WordPress (that is where they see the new version), then call `switch_speed_fix` with `to: use_update`. Don't turn such a fix on with `to: on`: it answers `update_to_check`. Defer scripts is updated for visitors only in WordPress (`in_wordpress_only`).
 7. **Measure.** WordPress picks each change up within seconds with plugin 2.7.0 and later, a minute or two on older versions (`get_wordpress` shows the state). `caches.clear_it_yourself` lists the page caches Arva SEO can't clear: ask the person to clear the ones with `needs_clearing_now` first, or PageSpeed may test the old page. The caches Arva SEO can clear are cleared at most every 15 minutes, so wait a little before testing a second switch. Then `run_pagespeed_test` again to show the difference.
 
+## Let Arva Assistant do it step by step (speed goal)
+
+When the person would rather not switch fixes one by one, offer a speed goal: Arva Assistant tries five safe fixes (the main image first, image sizes, lazy-loading, faster Google Fonts and the mobile viewport tag) one at a time, checks up to five key pages as a visitor after each, keeps a fix only when every page works and the phone score did not fall by more than 3 points, and switches it off again otherwise.
+
+1. `get_speed_goal` shows whether one can start (`can_start`, `blocked_by`) and the latest one's steps.
+2. `start_speed_goal` without `confirmed` changes nothing and returns the scope: the page, how many PageSpeed tests it may use (2 to 10, no AI credits), the fixes and the checks. Read it to the person in plain words.
+3. Only when they approve, call it again with `confirmed: true`. It changes the live website and runs by itself for up to 4 hours; they can ask you to stop it with `stop_speed_goal`, and undo a kept fix with `switch_speed_fix` to `off`.
+4. Check progress with `get_speed_goal`. It stops at 90 on phones, when no safe fix is left or when the test budget ends. A score is a lab result, never a promise.
+
 ## Rules
 
 - These change the live website: always ask before trying or turning on a fix.

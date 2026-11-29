@@ -14,7 +14,9 @@ Do your SEO in Claude with [Arva SEO](https://arvaseo.com), using the Claude pla
   - **improve-page-copy**: better titles, meta descriptions and H1s for audited pages, saved to Optimize for review.
   - **monthly-report**: explains what changed and creates a client report with a summary and next steps.
   - **publish-to-wordpress**: sends finished drafts and SEO titles and descriptions to WordPress, within what the site allows.
-  - **speed-up-wordpress**: tries the Arva SEO Connector's PageSpeed fixes on your WordPress site, then turns them on once you've checked your pages.
+  - **speed-up-wordpress**: tries the Arva SEO Connector's PageSpeed fixes on your WordPress site, then turns them on once you've checked your pages, or lets Arva Assistant try five safe ones step by step with a speed goal.
+  - **speed-up-my-code**: makes the code changes Arva SEO's PageSpeed tests call for on a website built with code or an AI tool (Claude, Lovable, Bolt, v0, Replit), in the project you have open, then marks them done and tests again once you've deployed.
+  - **plan-social-posts**: plans your social posts in the Arva SEO Social calendar from your pages and wins, and sends them to a client to approve.
 
 Claude shows you its work before saving it, and asks before replacing anything already there.
 

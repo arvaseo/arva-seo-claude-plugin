@@ -14,7 +14,9 @@ The plugin adds:
   - **improve-page-copy**: better titles, meta descriptions and H1s for audited pages, saved to Optimize for review.
   - **monthly-report**: what changed, and a client report with a summary and next steps.
   - **publish-to-wordpress**: sends drafts and SEO titles and descriptions to WordPress, within what the site allows.
-  - **speed-up-wordpress**: tries the Arva SEO Connector's PageSpeed fixes on your WordPress site, then turns them on once you've checked your pages.
+  - **speed-up-wordpress**: tries the Arva SEO Connector's PageSpeed fixes on your WordPress site, then turns them on once you've checked your pages, or lets Arva Assistant try five safe ones step by step with a speed goal.
+  - **speed-up-my-code**: makes the code changes Arva SEO's PageSpeed tests call for on a website built with code or an AI tool (Claude, Lovable, Bolt, v0, Replit), in the project you have open, then marks them done and tests again once you've deployed.
+  - **plan-social-posts**: plans your social posts in the Arva SEO Social calendar from your pages and wins, and sends them to a client to approve.
 
 ## Install
 
@@ -43,6 +45,7 @@ You can also add the connector on its own, from [Arva SEO's listing in Claude's 
 - "Write a brief for my next content piece on bayside-dental.com."
 - "Draft the article about dental implant costs from its brief."
 - "Improve the title and meta description of my homepage."
+- "Assess my service page, show the evidence and save a draft for review."
 
 ## What Claude can and can't do
 
