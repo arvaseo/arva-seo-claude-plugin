@@ -1,10 +1,10 @@
 # Arva SEO
 
-Do your SEO in Claude with [Arva SEO](https://arvaseo.com), using the Claude plan you already have: set up and verify a website, research keywords, build a fix plan, study competitors, write content and page copy, report to clients and send finished work to WordPress. Claude works with your Arva SEO account and saves its work there, where you and your team review it. No API key is needed: you sign in to your Arva SEO account once and approve.
+Do your SEO in Claude with [Arva SEO](https://arvaseo.com), using the Claude plan you already have: set up and verify a website, research keywords, build a fix plan, study competitors, write content and page copy, get the weekly update and the work waiting for you, and send finished work to WordPress. Claude works with your Arva SEO account and saves its work there, where you and your team review it. No API key is needed: you sign in to your Arva SEO account once and approve.
 
 ## What's included
 
-- **The Arva SEO connector**, `https://api.arvaseo.com/mcp`: Arva SEO's own MCP server, with tools for your websites, verification and audits; Search Console and GA4 data, keywords, rankings and the keyword map; PageSpeed, AI search, local SEO and tasks; backlinks, competitors, findings and client reports; content, page copy, WordPress and its PageSpeed fixes.
+- **The Arva SEO connector**, `https://api.arvaseo.com/mcp`: Arva SEO's own MCP server, with tools for your websites, verification and audits; Search Console and GA4 data, keywords, rankings and the keyword map; PageSpeed, AI search, local SEO and tasks; backlinks, competitors, findings and reports; content, page copy, WordPress and its PageSpeed fixes.
 - **Skills**, following the SEO cycle:
   - **get-started**: adds a website (its first check starts straight away) and walks you through verifying it right in the chat: connecting Google when the website is in Search Console, or steps for your platform (WordPress, Shopify, Wix, Squarespace, Webflow and more) and DNS host.
   - **keyword-research**: finds quick wins in Search Console and new keyword ideas, saves them, gives each one a page and tracks rankings.
@@ -12,11 +12,11 @@ Do your SEO in Claude with [Arva SEO](https://arvaseo.com), using the Claude pla
   - **competitor-research**: compares you with competitors, finds the keyword and link gaps, and adds link prospects to your outreach pipeline.
   - **write-content-brief** and **write-content-draft**: plan and write articles with your business's own experience, saved to Content.
   - **improve-page-copy**: better titles, meta descriptions and H1s for audited pages, saved to Optimize for review.
-  - **monthly-report**: explains what changed and creates a client report with a summary and next steps.
+  - **monthly-report**: explains what changed and creates a report with a summary and next steps.
   - **publish-to-wordpress**: sends finished drafts and SEO titles and descriptions to WordPress, within what the site allows.
-  - **speed-up-wordpress**: tries the Arva SEO Connector's PageSpeed fixes on your WordPress site, then turns them on once you've checked your pages, or lets Arva Assistant try five safe ones step by step with a speed goal.
+  - **speed-up-wordpress**: tries the Arva SEO Connector's PageSpeed fixes on your WordPress site, then turns them on once you've checked your pages, or lets Arva SEO try five safe ones step by step with a speed goal.
   - **speed-up-my-code**: makes the code changes Arva SEO's PageSpeed tests call for on a website built with code or an AI tool (Claude, Lovable, Bolt, v0, Replit), in the project you have open, then marks them done and tests again once you've deployed.
-  - **plan-social-posts**: plans your social posts in the Arva SEO Social calendar from your pages and wins, and sends them to a client to approve.
+  - **plan-social-posts**: plans your social posts in the Arva SEO Social calendar from your pages and wins, and asks for approval before they go out.
 
 Claude shows you its work before saving it, and asks before replacing anything already there.
 
@@ -55,7 +55,7 @@ Then run `/mcp`, choose **arva-seo** and sign in to Arva SEO in your browser.
 - "What should I fix first on my website?"
 - "Who are my competitors outranking me for, and who links to them?"
 - "Write a brief for my next content piece."
-- "Create last month's client report."
+- "Create last month's report."
 - "Send the dental implants article to WordPress as a draft."
 
 ## Help

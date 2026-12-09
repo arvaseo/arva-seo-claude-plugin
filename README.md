@@ -1,6 +1,6 @@
 # Arva SEO for Claude
 
-Do your SEO in Claude with [Arva SEO](https://arvaseo.com), using the Claude plan you already have: set up and verify a website, research keywords, build a fix plan, study competitors, write content and page copy, report to clients and send finished work to WordPress. Claude works with your Arva SEO account and saves its work there for you to review. No API key needed: you sign in to your Arva SEO account once.
+Do your SEO in Claude with [Arva SEO](https://arvaseo.com), using the Claude plan you already have: set up and verify a website, research keywords, build a fix plan, study competitors, write content and page copy, get the weekly update and the work waiting for you, and send finished work to WordPress. Claude works with your Arva SEO account and saves its work there for you to review. No API key needed: you sign in to your Arva SEO account once.
 
 The plugin adds:
 
@@ -12,11 +12,11 @@ The plugin adds:
   - **competitor-research**: the keyword and link gaps against competitors, and link prospects for outreach.
   - **write-content-brief** and **write-content-draft**: plan and write articles, saved to Content.
   - **improve-page-copy**: better titles, meta descriptions and H1s for audited pages, saved to Optimize for review.
-  - **monthly-report**: what changed, and a client report with a summary and next steps.
+  - **monthly-report**: what changed, and a report with a summary and next steps.
   - **publish-to-wordpress**: sends drafts and SEO titles and descriptions to WordPress, within what the site allows.
-  - **speed-up-wordpress**: tries the Arva SEO Connector's PageSpeed fixes on your WordPress site, then turns them on once you've checked your pages, or lets Arva Assistant try five safe ones step by step with a speed goal.
+  - **speed-up-wordpress**: tries the Arva SEO Connector's PageSpeed fixes on your WordPress site, then turns them on once you've checked your pages, or lets Arva SEO try five safe ones step by step with a speed goal.
   - **speed-up-my-code**: makes the code changes Arva SEO's PageSpeed tests call for on a website built with code or an AI tool (Claude, Lovable, Bolt, v0, Replit), in the project you have open, then marks them done and tests again once you've deployed.
-  - **plan-social-posts**: plans your social posts in the Arva SEO Social calendar from your pages and wins, and sends them to a client to approve.
+  - **plan-social-posts**: plans your social posts in the Arva SEO Social calendar from your pages and wins, and asks for approval before they go out.
 
 ## Install
 
