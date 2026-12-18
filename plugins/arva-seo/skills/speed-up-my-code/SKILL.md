@@ -20,7 +20,7 @@ Work in the website's own project folder. If no project is open, ask the person 
    - No `test` yet: offer `run_pagespeed_test`, which uses one PageSpeed test from the plan per page and device (say so first), then read the fixes once it has finished.
 2. **Agree what to change.** List the open fixes (status todo or still_there), biggest saving first, in plain words. Say which are exact and which are advice. Let the person choose; skip none silently.
 3. **Change the code.** For each chosen fix:
-   - Find where the tag or setting comes from. The fixes name files by their address on the live site (for example `/assets/index-a1b2.js` or `/images/hero.jpg`): search the project for the component, layout, `index.html` or settings file that produces them. Built files under `dist/` or `.next/` are outputs: change the source instead.
+   - Find where the tag or setting comes from. The fixes name files by their address on the live site (for example `/assets/index-a1b2.js` or `/css/style.css`): search the project for the component, layout, `index.html` or settings file that produces them. Built files under `dist/` or `.next/` are outputs: change the source instead.
    - Make the smallest change that does what the fix says, in the project's own style (for Next.js, the `<Image priority>` or `<Script strategy="lazyOnload">` way; for a host, the settings file the fix names).
    - Keep the page looking and working the same. For "Let chat widgets and trackers wait", keep any inline setup (such as `window.intercomSettings`) where it is.
    - For "Send the page ready-made" (pre-rendering), explain the change and its size before starting: it can touch the build setup.
